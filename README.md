@@ -1,2 +1,29 @@
 # Java-String-DSA
-A structured collection of String Data Structures and Algorithms problems solved in Java, organized by core problem-solving patterns with time and space complexity notes.
+# Java Strings — DSA Solutions
+
+A collection of **String** data structure and algorithm problems solved in **Java**, organized by problem-solving pattern.
+
+## Topics & Patterns Covered
+- **Basics & Traversal** (`src/basics/`)
+- **Two Pointers** (`src/two_pointers/`)
+- **Sliding Window** (`src/sliding_window/`)
+- **Hashing & Frequency Counting** (`src/hashing_frequency/`)
+- **Pattern & Prefix Matching** (`src/pattern_matching/`)
+- **Dynamic Programming on Strings** (`src/dp_strings/`)
+
+## Progress Tracker
+
+| # | Problem | Pattern | Time Complexity | Space Complexity | Solution |
+|---|---|---|---|---|---|
+| 1 | Reverse a String | String Traversal / `StringBuilder` | O(n) | O(n) | [ReverseString.java](src/basics/ReverseString.java) |
+
+## Key Java Notes for String DSA
+- **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
+- **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
+- **Check edge cases:** Always test `null`, empty strings (`""`), single characters, spaces, and case sensitivity.
+
+## How to Run Locally
+
+```bash
+javac -d out src/basics/ReverseString.java
+java -cp out basics.ReverseString
