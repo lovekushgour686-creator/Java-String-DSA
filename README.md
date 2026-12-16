@@ -16,6 +16,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | # | Problem | Pattern | Time Complexity | Space Complexity | Solution |
 |---|---|---|---|---|---|
 | 1 | Reverse a String | String Traversal / `StringBuilder` | O(n) | O(n) | [ReverseString.java](src/basics/ReverseString.java) |
+| 2 | Palindrome Check (`Yes` / `No`) | Two Pointers | O(n) | O(1) | [PalindromeCheck.java](src/basics/PalindromeCheck.java) |
 
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
