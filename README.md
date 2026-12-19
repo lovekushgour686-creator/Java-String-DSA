@@ -19,6 +19,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 2 | Palindrome Check (`Yes` / `No`) | Two Pointers | O(n) | O(1) | [PalindromeCheck.java](src/basics/PalindromeCheck.java) |
 | 3 | Check if Two Strings are Anagrams | Sorting / Frequency Count | O(n log n) | O(n) | [String03.java](src/hashing_frequency/String03.java) |
 | 4 | Count Vowels in a String | Character Scan / Case Check | O(n) | O(1) | [String04.java](src/basics/String04.java) |
+| 5 | Count Occurrences of a Character | Linear Scan / Character Match | O(n) | O(1) | [String05.java](src/basics/String05.java) |
 
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
