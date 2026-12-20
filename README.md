@@ -20,7 +20,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 3 | Check if Two Strings are Anagrams | Sorting / Frequency Count | O(n log n) | O(n) | [String03.java](src/hashing_frequency/String03.java) |
 | 4 | Count Vowels in a String | Character Scan / Case Check | O(n) | O(1) | [String04.java](src/basics/String04.java) |
 | 5 | Count Occurrences of a Character | Linear Scan / Character Match | O(n) | O(1) | [String05.java](src/basics/String05.java) |
-
+| 6 | Remove All Spaces from a String | Linear Scan / Space Filter | O(n) | O(1) | [String06.java](src/basics/String06.java) |
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
 - **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
