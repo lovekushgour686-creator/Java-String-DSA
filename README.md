@@ -23,6 +23,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 6 | Remove All Spaces from a String | Linear Scan / Space Filter | O(n) | O(1) | [String06.java](src/basics/String06.java) |
 | 7 | Remove All Spaces from a String (Built-in) | `String.replace()` | O(n) | O(n) | [String07.java](src/basics/String07.java) |
 | 8 | Lexicographically Smallest and Largest Substring of Length K | Fixed Sliding Window / `compareTo()` | O(n · k) | O(k) | [String08.java](src/sliding_window/String08.java) |
+| 9 | Count Non-Space Characters in a String | Linear Scan / Space Subtraction | O(n) | O(1) | [String09.java](src/basics/String09.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9]
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
 - **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
