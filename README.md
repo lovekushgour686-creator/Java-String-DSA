@@ -25,6 +25,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 8 | Lexicographically Smallest and Largest Substring of Length K | Fixed Sliding Window / `compareTo()` | O(n · k) | O(k) | [String08.java](src/sliding_window/String08.java) |
 | 9 | Count Non-Space Characters in a String | Linear Scan / Space Subtraction | O(n) | O(1) | [String09.java](src/basics/String09.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9]
 | 10 | Find Duplicate Characters | Nested Loop Frequency Scan | O(n²) | O(n) | [String10.java](src/hashing_frequency/String10.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+| 11 | Count Words in a String | `trim()`, `isEmpty()`, `split("\\s+")` | O(n) | O(n) | [String11.java](src/basics/String11.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
 - **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
