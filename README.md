@@ -28,6 +28,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 11 | Count Words in a String | `trim()`, `isEmpty()`, `split("\\s+")` | O(n) | O(n) | [String11.java](src/basics/String11.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
 | 12 | Compare Vowel and Consonant Counts | Character Scan / Comparison | O(n) | O(1) | [String12.java](src/basics/String12.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
 | 13 | Remove Vowels from a String | `StringBuilder` / Character Filter | O(n) | O(n) | [String13.java](src/basics/String13.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+| 14 | Check if Two Strings are Anagrams (Line Input) | Sorting / `compareTo()` | O(n log n) | O(n) | [String14.java](src/hashing_frequency/String14.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
 - **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
