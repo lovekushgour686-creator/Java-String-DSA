@@ -30,6 +30,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 13 | Remove Vowels from a String | `StringBuilder` / Character Filter | O(n) | O(n) | [String13.java](src/basics/String13.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
 | 14 | Check if Two Strings are Anagrams (Line Input) | Sorting / `compareTo()` | O(n log n) | O(n) | [String14.java](src/hashing_frequency/String14.java) |[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
 | 15 | Vowel vs. Consonant Ratio (`YES` / `NO` / `SAME`) | Character Scan / Comparison | O(n) | O(1) | [String15.java](src/basics/String15.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+| 16 | Remove Characters of `s2` from `s1` | `LinkedHashMap` / Character Filter | O(n + m) | O(k) | [String16.java](src/hashing_frequency/String16.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
 - **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
