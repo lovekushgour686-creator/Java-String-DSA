@@ -33,6 +33,7 @@ A collection of **String** data structure and algorithm problems solved in **Jav
 | 16 | Remove Characters of `s2` from `s1` | `LinkedHashMap` / Character Filter | O(n + m) | O(k) | [String16.java](src/hashing_frequency/String16.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
 | 17 | Distinct Characters in Exactly K Groups | Run-Length Boundaries / `HashMap` | O(n) | O(k) | [String17.java](src/hashing_frequency/String17.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
 | 18 | Reverse a String Using Two Pointers | Two Pointers / Char Array Swap | O(n) | O(n) | [String18.java](src/two_pointers/String18.java)[cite: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+| 21 | Count Words Separated by Whitespace (`\s+`) | `trim()`, `isEmpty()`, `split("\\s+")` | O(n) | O(n) | [string21.java](src/basics/string21.java) |
 ## Key Java Notes for String DSA
 - **Avoid `+` concatenation in loops:** `String` objects are immutable in Java; use `StringBuilder` for $O(n)$ building instead of repeated concatenation.
 - **Watch input reading:** `Scanner.next()` reads a single token (stops at whitespace), whereas `Scanner.nextLine()` reads an entire line including spaces.
